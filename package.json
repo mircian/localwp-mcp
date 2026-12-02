@@ -1,0 +1,38 @@
+{
+  "name": "local-addon-mcp",
+  "productName": "MCP Server",
+  "version": "0.1.0",
+  "description": "Exposes an MCP server so AI clients can start/stop Local sites, run WP-CLI and read DB credentials.",
+  "main": "lib/main.js",
+  "renderer": "lib/renderer.js",
+  "license": "MIT",
+  "keywords": [
+    "local-addon",
+    "mcp"
+  ],
+  "bgColor": "#1a1a1a",
+  "files": [
+    "lib",
+    "package.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "test": "vitest run",
+    "link": "sh scripts/link.sh"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@getflywheel/local": "^10.2.0",
+    "@types/node": "^22.20.7",
+    "@types/react": "^16.14.71",
+    "electron": "^45.6.0",
+    "react": "^16.14.0",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.7"
+  }
+}
